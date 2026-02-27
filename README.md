@@ -1,0 +1,2 @@
+# Groundwater-Level-Forecasting-Depletion-Risk-Detection
+Groundwater Level Forecasting &amp; Depletion Risk Detection=> is an intelligent system that analyzes historical groundwater data, rainfall, and usage patterns to predict future water levels. It detects early signs of depletion risk and provides timely alerts, enabling sustainable water management and preventing potential water scarcity crises.
